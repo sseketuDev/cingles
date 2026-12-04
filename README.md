@@ -277,14 +277,13 @@ En el computador el visor muestra el PDF dentro de la página. En el celular se 
 Los formularios usan [Formspree](https://formspree.io), gratis hasta 50 envíos al mes.
 
 1. Crea una cuenta en formspree.io con el correo del colegio.
-2. Crea dos formularios: "Postulación" y "Trabaja con nosotros".
-3. Copia la dirección que te entregan (algo como `https://formspree.io/f/abcdwxyz`).
-4. Pégala dentro de `action=""`:
+2. Crea los formularios "Postulación" y "Trabaja con nosotros".
+3. Copia la dirección que te entrega cada formulario y configúrala dentro de `action`:
    - Postulación: en `parciales/formulario-postulacion.html`. Luego ejecuta `python scripts/sincronizar-bloques.py`, que lo copia en `admision.html`.
-   - Trabajo: directamente en `trabaja-con-nosotros.html`.
-5. Haz un envío de prueba y confirma el correo que Formspree te enviará.
+   - Trabajo: en `trabaja-con-nosotros.html` (actualmente `https://formspree.io/f/mdeznykd`).
+4. Haz un envío de prueba y confirma el correo que Formspree te enviará.
 
-Mientras `action` esté vacío, el formulario muestra en pantalla que todavía no está conectado y ofrece el teléfono, para que nadie crea que envió algo.
+Si el `action` de un formulario está vacío, muestra en pantalla que todavía no está conectado y ofrece el teléfono, para que nadie crea que envió algo.
 
 El formulario de trabajo pide un **enlace** al CV (Google Drive, Dropbox o LinkedIn), porque el plan gratuito de Formspree no recibe archivos adjuntos.
 
